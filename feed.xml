@@ -5,7 +5,7 @@
     <description>每日 AI 生成嘅精選資訊摘要</description>
     <link>https://your-username.github.io/xteink-rss/</link>
     <language>zh-hant</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:53:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:24:34 GMT</lastBuildDate>
     <generator>AI RSS Generator v1.0</generator>
     <atom:link href="https://your-username.github.io/xteink-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <category>AI 摘要</category>
@@ -17,12 +17,12 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</description>
-      <pubDate>Fri, 01 Jan 2027 04:53:46 GMT</pubDate>
-      <guid>365de8a40ac796f34cf202f4d38748a0</guid>
+      <pubDate>Sat, 02 Jan 2027 04:24:34 GMT</pubDate>
+      <guid>8f00bc044aac3dbb2468fc9f88012c37</guid>
       <category>AI 摘要</category>
       <author>AI Assistant</author>
       <content:encoded>## 項目 1: AI 生成內容
@@ -30,7 +30,7 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</content:encoded>
@@ -43,12 +43,12 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</description>
-      <pubDate>Fri, 01 Jan 2027 04:53:46 GMT</pubDate>
-      <guid>87bd8e2144883a78005218107f1c99c0</guid>
+      <pubDate>Sat, 02 Jan 2027 04:24:34 GMT</pubDate>
+      <guid>eee38a9840f8c7ea18a2c4449bda218f</guid>
       <category>AI 摘要</category>
       <author>AI Assistant</author>
       <content:encoded>## 項目 2: AI 生成內容
@@ -56,7 +56,7 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</content:encoded>
@@ -69,12 +69,12 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</description>
-      <pubDate>Fri, 01 Jan 2027 04:53:46 GMT</pubDate>
-      <guid>acb642f57a1bc4112b1f5c8d46fc3d3c</guid>
+      <pubDate>Sat, 02 Jan 2027 04:24:34 GMT</pubDate>
+      <guid>0283476bbf849f61d3ce729b4f499576</guid>
       <category>AI 摘要</category>
       <author>AI Assistant</author>
       <content:encoded>## 項目 3: AI 生成內容
@@ -82,7 +82,7 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</content:encoded>
@@ -95,12 +95,12 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</description>
-      <pubDate>Fri, 01 Jan 2027 04:53:46 GMT</pubDate>
-      <guid>fa2f3270f4d7f0fa4efc91561b9e429e</guid>
+      <pubDate>Sat, 02 Jan 2027 04:24:34 GMT</pubDate>
+      <guid>e6ea056f3f4cbe8670a130d3683c176e</guid>
       <category>AI 摘要</category>
       <author>AI Assistant</author>
       <content:encoded>## 項目 4: AI 生成內容
@@ -108,7 +108,7 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</content:encoded>
@@ -121,12 +121,12 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</description>
-      <pubDate>Fri, 01 Jan 2027 04:53:46 GMT</pubDate>
-      <guid>9a51ce84ac70718e413a5d4ced00d403</guid>
+      <pubDate>Sat, 02 Jan 2027 04:24:34 GMT</pubDate>
+      <guid>c7c541e7d089ee78f591324d304719a5</guid>
       <category>AI 摘要</category>
       <author>AI Assistant</author>
       <content:encoded>## 項目 5: AI 生成內容
@@ -134,7 +134,7 @@
 呢個係樣本內容。當你設定好 AI API 之後，呢度會自動生成每日精選摘要。
 
 - 標題：每日精選
-- 日期：2027-01-01
+- 日期：2027-01-02
 - 類別：AI 摘要
 
 請設定 OPENAI_API_KEY 環境變數嚟啟用 AI 生成功能。</content:encoded>
